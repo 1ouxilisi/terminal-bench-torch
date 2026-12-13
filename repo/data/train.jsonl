@@ -1,0 +1,240 @@
+{"id": "100", "text": "This product is bad.", "expected_label": "negative"}
+{"id": "10", "text": "Honestly, broken.", "expected_label": "negative"}
+{"id": "126", "text": "The service was awful.", "expected_label": "negative"}
+{"id": "106", "text": "The service was hate.", "expected_label": "negative"}
+{"id": "58", "text": "The product is poor and disappointing!", "expected_label": "negative"}
+{"id": "71", "text": "Honestly, great.", "expected_label": "positive"}
+{"id": "19", "text": "Overall a excellent experience", "expected_label": "positive"}
+{"id": "198", "text": "The product is waste and disappointing", "expected_label": "negative"}
+{"id": "184", "text": "Honestly, waste!", "expected_label": "negative"}
+{"id": "144", "text": "Honestly, slow", "expected_label": "negative"}
+{"id": "226", "text": "Honestly, terrible!", "expected_label": "negative"}
+{"id": "158", "text": "Overall a disappointing experience", "expected_label": "negative"}
+{"id": "168", "text": "The service was waste.", "expected_label": "negative"}
+{"id": "235", "text": "The service was fast.", "expected_label": "positive"}
+{"id": "209", "text": "The product is fast and love.", "expected_label": "positive"}
+{"id": "141", "text": "The result is nice", "expected_label": "positive"}
+{"id": "215", "text": "This product is reliable.", "expected_label": "positive"}
+{"id": "27", "text": "The service was reliable", "expected_label": "positive"}
+{"id": "103", "text": "I think it is worth.", "expected_label": "positive"}
+{"id": "90", "text": "I think it is bad!", "expected_label": "negative"}
+{"id": "134", "text": "It feels terrible.", "expected_label": "negative"}
+{"id": "9", "text": "The product is good and fast!", "expected_label": "positive"}
+{"id": "18", "text": "Honestly, waste.", "expected_label": "negative"}
+{"id": "74", "text": "It feels hate", "expected_label": "negative"}
+{"id": "166", "text": "The service was terrible", "expected_label": "negative"}
+{"id": "186", "text": "Overall a terrible experience!", "expected_label": "negative"}
+{"id": "175", "text": "I think it is happy", "expected_label": "positive"}
+{"id": "56", "text": "The result is slow.", "expected_label": "negative"}
+{"id": "180", "text": "This product is awful!", "expected_label": "negative"}
+{"id": "28", "text": "The service was disappointing!", "expected_label": "negative"}
+{"id": "20", "text": "The service was awful.", "expected_label": "negative"}
+{"id": "36", "text": "The product is bad and terrible", "expected_label": "negative"}
+{"id": "86", "text": "Honestly, slow!", "expected_label": "negative"}
+{"id": "75", "text": "The product is reliable and good", "expected_label": "positive"}
+{"id": "142", "text": "The result is broken", "expected_label": "negative"}
+{"id": "29", "text": "The product is love and good", "expected_label": "positive"}
+{"id": "119", "text": "The result is happy.", "expected_label": "positive"}
+{"id": "81", "text": "This product is fast!", "expected_label": "positive"}
+{"id": "159", "text": "The result is smooth.", "expected_label": "positive"}
+{"id": "199", "text": "The service was love", "expected_label": "positive"}
+{"id": "139", "text": "Overall a great experience", "expected_label": "positive"}
+{"id": "61", "text": "The service was nice", "expected_label": "positive"}
+{"id": "131", "text": "The result is reliable.", "expected_label": "positive"}
+{"id": "123", "text": "I think it is happy!", "expected_label": "positive"}
+{"id": "202", "text": "Honestly, hate", "expected_label": "negative"}
+{"id": "95", "text": "Honestly, happy!", "expected_label": "positive"}
+{"id": "97", "text": "The service was reliable", "expected_label": "positive"}
+{"id": "121", "text": "The product is love and worth!", "expected_label": "positive"}
+{"id": "78", "text": "The result is slow!", "expected_label": "negative"}
+{"id": "132", "text": "This product is bad.", "expected_label": "negative"}
+{"id": "232", "text": "The service was poor!", "expected_label": "negative"}
+{"id": "120", "text": "The result is broken!", "expected_label": "negative"}
+{"id": "93", "text": "The product is worth and excellent!", "expected_label": "positive"}
+{"id": "11", "text": "It feels fast.", "expected_label": "positive"}
+{"id": "57", "text": "It feels nice.", "expected_label": "positive"}
+{"id": "212", "text": "The service was disappointing", "expected_label": "negative"}
+{"id": "145", "text": "It feels good.", "expected_label": "positive"}
+{"id": "31", "text": "The result is good.", "expected_label": "positive"}
+{"id": "104", "text": "The result is hate.", "expected_label": "negative"}
+{"id": "112", "text": "Honestly, waste", "expected_label": "negative"}
+{"id": "230", "text": "Honestly, buggy", "expected_label": "negative"}
+{"id": "201", "text": "The result is great", "expected_label": "positive"}
+{"id": "190", "text": "It feels awful.", "expected_label": "negative"}
+{"id": "127", "text": "The result is excellent", "expected_label": "positive"}
+{"id": "33", "text": "The result is nice", "expected_label": "positive"}
+{"id": "80", "text": "Overall a poor experience.", "expected_label": "negative"}
+{"id": "153", "text": "It feels great.", "expected_label": "positive"}
+{"id": "4", "text": "The result is disappointing!", "expected_label": "negative"}
+{"id": "225", "text": "This product is great", "expected_label": "positive"}
+{"id": "151", "text": "The service was love.", "expected_label": "positive"}
+{"id": "37", "text": "Honestly, fast", "expected_label": "positive"}
+{"id": "189", "text": "The product is reliable and fast", "expected_label": "positive"}
+{"id": "176", "text": "I think it is slow", "expected_label": "negative"}
+{"id": "129", "text": "The product is excellent and excellent!", "expected_label": "positive"}
+{"id": "96", "text": "Overall a slow experience.", "expected_label": "negative"}
+{"id": "101", "text": "Honestly, nice.", "expected_label": "positive"}
+{"id": "83", "text": "This product is great", "expected_label": "positive"}
+{"id": "194", "text": "The result is poor!", "expected_label": "negative"}
+{"id": "195", "text": "The result is excellent.", "expected_label": "positive"}
+{"id": "155", "text": "I think it is reliable.", "expected_label": "positive"}
+{"id": "181", "text": "The result is great", "expected_label": "positive"}
+{"id": "200", "text": "The service was bad", "expected_label": "negative"}
+{"id": "136", "text": "It feels waste!", "expected_label": "negative"}
+{"id": "69", "text": "It feels worth!", "expected_label": "positive"}
+{"id": "220", "text": "The result is bad!", "expected_label": "negative"}
+{"id": "98", "text": "This product is broken", "expected_label": "negative"}
+{"id": "21", "text": "It feels great.", "expected_label": "positive"}
+{"id": "35", "text": "The service was great", "expected_label": "positive"}
+{"id": "192", "text": "The product is awful and waste.", "expected_label": "negative"}
+{"id": "182", "text": "The result is awful!", "expected_label": "negative"}
+{"id": "221", "text": "The result is smooth!", "expected_label": "positive"}
+{"id": "41", "text": "Overall a great experience", "expected_label": "positive"}
+{"id": "171", "text": "It feels happy", "expected_label": "positive"}
+{"id": "92", "text": "I think it is bad", "expected_label": "negative"}
+{"id": "203", "text": "The product is nice and great", "expected_label": "positive"}
+{"id": "234", "text": "The service was bad", "expected_label": "negative"}
+{"id": "107", "text": "Honestly, smooth!", "expected_label": "positive"}
+{"id": "224", "text": "The service was hate.", "expected_label": "negative"}
+{"id": "5", "text": "The service was excellent.", "expected_label": "positive"}
+{"id": "49", "text": "The product is worth and reliable", "expected_label": "positive"}
+{"id": "146", "text": "The service was buggy", "expected_label": "negative"}
+{"id": "218", "text": "The product is disappointing and slow!", "expected_label": "negative"}
+{"id": "130", "text": "Honestly, bad", "expected_label": "negative"}
+{"id": "82", "text": "Overall a slow experience.", "expected_label": "negative"}
+{"id": "163", "text": "I think it is good", "expected_label": "positive"}
+{"id": "237", "text": "It feels excellent!", "expected_label": "positive"}
+{"id": "172", "text": "This product is hate", "expected_label": "negative"}
+{"id": "187", "text": "The product is great and worth.", "expected_label": "positive"}
+{"id": "44", "text": "Honestly, buggy.", "expected_label": "negative"}
+{"id": "204", "text": "Honestly, buggy", "expected_label": "negative"}
+{"id": "185", "text": "The product is good and good.", "expected_label": "positive"}
+{"id": "2", "text": "Overall a awful experience.", "expected_label": "negative"}
+{"id": "105", "text": "This product is worth.", "expected_label": "positive"}
+{"id": "137", "text": "It feels happy!", "expected_label": "positive"}
+{"id": "228", "text": "The product is awful and hate!", "expected_label": "negative"}
+{"id": "205", "text": "This product is good!", "expected_label": "positive"}
+{"id": "87", "text": "The result is excellent.", "expected_label": "positive"}
+{"id": "164", "text": "The product is awful and waste!", "expected_label": "negative"}
+{"id": "178", "text": "Honestly, hate.", "expected_label": "negative"}
+{"id": "118", "text": "Honestly, broken!", "expected_label": "negative"}
+{"id": "217", "text": "Honestly, reliable.", "expected_label": "positive"}
+{"id": "12", "text": "Honestly, bad.", "expected_label": "negative"}
+{"id": "196", "text": "I think it is buggy", "expected_label": "negative"}
+{"id": "6", "text": "This product is disappointing!", "expected_label": "negative"}
+{"id": "236", "text": "The result is poor", "expected_label": "negative"}
+{"id": "84", "text": "The product is awful and bad.", "expected_label": "negative"}
+{"id": "64", "text": "The product is bad and broken", "expected_label": "negative"}
+{"id": "206", "text": "Honestly, buggy!", "expected_label": "negative"}
+{"id": "32", "text": "It feels waste!", "expected_label": "negative"}
+{"id": "26", "text": "Overall a awful experience", "expected_label": "negative"}
+{"id": "99", "text": "I think it is excellent", "expected_label": "positive"}
+{"id": "227", "text": "I think it is reliable.", "expected_label": "positive"}
+{"id": "214", "text": "The result is broken!", "expected_label": "negative"}
+{"id": "48", "text": "The service was awful.", "expected_label": "negative"}
+{"id": "152", "text": "The service was bad.", "expected_label": "negative"}
+{"id": "70", "text": "Honestly, waste", "expected_label": "negative"}
+{"id": "67", "text": "It feels nice!", "expected_label": "positive"}
+{"id": "149", "text": "Honestly, fast.", "expected_label": "positive"}
+{"id": "40", "text": "The result is slow", "expected_label": "negative"}
+{"id": "24", "text": "Overall a broken experience!", "expected_label": "negative"}
+{"id": "239", "text": "It feels fast", "expected_label": "positive"}
+{"id": "160", "text": "The result is slow!", "expected_label": "negative"}
+{"id": "223", "text": "Overall a love experience!", "expected_label": "positive"}
+{"id": "53", "text": "I think it is worth", "expected_label": "positive"}
+{"id": "191", "text": "Honestly, worth", "expected_label": "positive"}
+{"id": "122", "text": "Overall a bad experience", "expected_label": "negative"}
+{"id": "25", "text": "The service was reliable", "expected_label": "positive"}
+{"id": "60", "text": "This product is broken", "expected_label": "negative"}
+{"id": "150", "text": "Overall a poor experience", "expected_label": "negative"}
+{"id": "117", "text": "I think it is excellent!", "expected_label": "positive"}
+{"id": "42", "text": "The result is waste", "expected_label": "negative"}
+{"id": "43", "text": "It feels reliable", "expected_label": "positive"}
+{"id": "59", "text": "The service was nice.", "expected_label": "positive"}
+{"id": "65", "text": "The service was happy", "expected_label": "positive"}
+{"id": "8", "text": "I think it is broken.", "expected_label": "negative"}
+{"id": "73", "text": "I think it is excellent", "expected_label": "positive"}
+{"id": "162", "text": "The service was awful!", "expected_label": "negative"}
+{"id": "179", "text": "The product is happy and excellent!", "expected_label": "positive"}
+{"id": "7", "text": "I think it is love.", "expected_label": "positive"}
+{"id": "77", "text": "The product is excellent and smooth.", "expected_label": "positive"}
+{"id": "165", "text": "Overall a smooth experience!", "expected_label": "positive"}
+{"id": "14", "text": "Overall a terrible experience.", "expected_label": "negative"}
+{"id": "148", "text": "This product is awful.", "expected_label": "negative"}
+{"id": "174", "text": "The result is awful", "expected_label": "negative"}
+{"id": "138", "text": "Overall a poor experience", "expected_label": "negative"}
+{"id": "76", "text": "Overall a bad experience!", "expected_label": "negative"}
+{"id": "3", "text": "It feels nice", "expected_label": "positive"}
+{"id": "66", "text": "This product is terrible", "expected_label": "negative"}
+{"id": "79", "text": "Overall a great experience!", "expected_label": "positive"}
+{"id": "169", "text": "This product is smooth!", "expected_label": "positive"}
+{"id": "156", "text": "I think it is broken.", "expected_label": "negative"}
+{"id": "240", "text": "The product is disappointing and terrible.", "expected_label": "negative"}
+{"id": "38", "text": "The result is poor!", "expected_label": "negative"}
+{"id": "128", "text": "The product is bad and terrible!", "expected_label": "negative"}
+{"id": "34", "text": "The result is disappointing.", "expected_label": "negative"}
+{"id": "15", "text": "It feels happy", "expected_label": "positive"}
+{"id": "39", "text": "It feels fast.", "expected_label": "positive"}
+{"id": "188", "text": "I think it is waste!", "expected_label": "negative"}
+{"id": "114", "text": "I think it is disappointing.", "expected_label": "negative"}
+{"id": "154", "text": "The result is buggy.", "expected_label": "negative"}
+{"id": "111", "text": "It feels worth.", "expected_label": "positive"}
+{"id": "72", "text": "I think it is buggy!", "expected_label": "negative"}
+{"id": "85", "text": "I think it is happy.", "expected_label": "positive"}
+{"id": "115", "text": "The service was reliable.", "expected_label": "positive"}
+{"id": "173", "text": "I think it is smooth", "expected_label": "positive"}
+{"id": "216", "text": "It feels terrible.", "expected_label": "negative"}
+{"id": "193", "text": "Overall a fast experience!", "expected_label": "positive"}
+{"id": "157", "text": "It feels reliable", "expected_label": "positive"}
+{"id": "45", "text": "Honestly, great.", "expected_label": "positive"}
+{"id": "109", "text": "Overall a nice experience!", "expected_label": "positive"}
+{"id": "125", "text": "Honestly, worth", "expected_label": "positive"}
+{"id": "54", "text": "This product is buggy", "expected_label": "negative"}
+{"id": "63", "text": "The product is nice and excellent!", "expected_label": "positive"}
+{"id": "231", "text": "The result is fast.", "expected_label": "positive"}
+{"id": "143", "text": "The result is nice.", "expected_label": "positive"}
+{"id": "94", "text": "I think it is hate.", "expected_label": "negative"}
+{"id": "102", "text": "This product is awful", "expected_label": "negative"}
+{"id": "116", "text": "The result is slow", "expected_label": "negative"}
+{"id": "135", "text": "This product is nice", "expected_label": "positive"}
+{"id": "46", "text": "The service was buggy!", "expected_label": "negative"}
+{"id": "177", "text": "I think it is love!", "expected_label": "positive"}
+{"id": "62", "text": "The result is hate!", "expected_label": "negative"}
+{"id": "133", "text": "It feels nice.", "expected_label": "positive"}
+{"id": "197", "text": "The service was smooth!", "expected_label": "positive"}
+{"id": "51", "text": "The product is fast and great", "expected_label": "positive"}
+{"id": "170", "text": "Honestly, hate", "expected_label": "negative"}
+{"id": "68", "text": "I think it is poor!", "expected_label": "negative"}
+{"id": "89", "text": "Overall a smooth experience", "expected_label": "positive"}
+{"id": "1", "text": "It feels reliable.", "expected_label": "positive"}
+{"id": "52", "text": "I think it is buggy", "expected_label": "negative"}
+{"id": "222", "text": "Overall a poor experience.", "expected_label": "negative"}
+{"id": "233", "text": "This product is nice!", "expected_label": "positive"}
+{"id": "91", "text": "Overall a excellent experience", "expected_label": "positive"}
+{"id": "47", "text": "It feels great", "expected_label": "positive"}
+{"id": "50", "text": "This product is bad.", "expected_label": "negative"}
+{"id": "229", "text": "The product is happy and reliable!", "expected_label": "positive"}
+{"id": "161", "text": "The result is reliable.", "expected_label": "positive"}
+{"id": "167", "text": "It feels excellent.", "expected_label": "positive"}
+{"id": "17", "text": "This product is fast.", "expected_label": "positive"}
+{"id": "22", "text": "I think it is broken", "expected_label": "negative"}
+{"id": "147", "text": "Honestly, happy.", "expected_label": "positive"}
+{"id": "210", "text": "Overall a broken experience!", "expected_label": "negative"}
+{"id": "211", "text": "I think it is nice", "expected_label": "positive"}
+{"id": "208", "text": "It feels poor", "expected_label": "negative"}
+{"id": "183", "text": "Overall a reliable experience", "expected_label": "positive"}
+{"id": "213", "text": "The service was excellent.", "expected_label": "positive"}
+{"id": "113", "text": "It feels great.", "expected_label": "positive"}
+{"id": "23", "text": "The product is good and smooth", "expected_label": "positive"}
+{"id": "140", "text": "This product is awful", "expected_label": "negative"}
+{"id": "13", "text": "Honestly, worth", "expected_label": "positive"}
+{"id": "207", "text": "The result is great.", "expected_label": "positive"}
+{"id": "16", "text": "It feels awful.", "expected_label": "negative"}
+{"id": "219", "text": "Honestly, great!", "expected_label": "positive"}
+{"id": "55", "text": "It feels great.", "expected_label": "positive"}
+{"id": "30", "text": "It feels poor", "expected_label": "negative"}
+{"id": "88", "text": "Overall a waste experience!", "expected_label": "negative"}
+{"id": "110", "text": "The service was bad!", "expected_label": "negative"}
+{"id": "238", "text": "The product is waste and buggy", "expected_label": "negative"}
+{"id": "108", "text": "Overall a buggy experience!", "expected_label": "negative"}
+{"id": "124", "text": "It feels bad.", "expected_label": "negative"}

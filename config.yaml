@@ -1,0 +1,28 @@
+task_id: tinytext-cpu-inference
+version: 1.0.0
+title: "CPU-only PyTorch inference: checkpoint loading, masked pooling, determinism"
+difficulty: medium-hard
+tags:
+  - python
+  - pytorch
+  - cpu-only
+  - inference
+  - checkpoint
+  - masked-pooling
+  - benchmark
+  - grader
+time_limit_sec: 1800
+max_agent_steps: 40
+workspace: repo
+test_command: "python -m unittest discover -s tests -v"
+grader_command: "python /grader/grader.py --submission /app/repo --hidden-tests /grader/hidden_tests"
+resources:
+  cpu: 2
+  memory_mb: 2048
+  network: none
+  gpu: false
+baseline:
+  visible_failures: 10
+  visible_tests: 13
+hidden_tests: 10
+golden_score: 1.0
