@@ -1,6 +1,6 @@
 # tinytext · CPU-only PyTorch inference task
 
-> 已整合进统一样本集：[terminal-bench-eval-suite](https://github.com/1ouxilisi/terminal-bench-eval-suite)（`tasks/torch`），对外展示优先使用样本集仓库。
+> **状态：已整合进统一样本集并冻结，不再主推。** 入口：[terminal-bench-eval-suite](https://github.com/1ouxilisi/terminal-bench-eval-suite)（`tasks/torch`）。
 
 一个 CPU-only 的 PyTorch 推理评测任务包：**checkpoint 加载、masked mean pooling、确定性推理、partial batch、token/accuracy 统计、防作弊判卷器**。与 `terminal-bench-tinyinfer` 互补（前者补评测工程，这个补 PyTorch 推理生命周期与 CPU-only 序列化）。
 
